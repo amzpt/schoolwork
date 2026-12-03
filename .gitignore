@@ -1,0 +1,14 @@
+gen/
+classes/
+dexout/
+bin/
+base.apk
+unsigned.apk
+res.zip
+srcs.txt
+cls.txt
+classes.dex
+*.idsig
+.gradle/
+.idea/
+local.properties

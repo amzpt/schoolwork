@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="e.bottle" android:versionCode="1" android:versionName="1.0">
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <application android:label="@string/app_name" android:icon="@drawable/app_icon" android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".FocusActivity" android:exported="false"/>
+        <activity android:name=".CodexActivity" android:exported="false"/>
+        <activity android:name=".PlantDetailActivity" android:exported="false"/>
+        <activity android:name=".ShopActivity" android:exported="false"/>
+        <activity android:name=".SettingsActivity" android:exported="false"/>
+    </application>
+</manifest>
